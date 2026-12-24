@@ -126,7 +126,7 @@ sets an element ceiling before its own schema validation.
 
 The optional x402 integration uses `@x402/evm@2.30.0` and
 `@x402/fetch@2.30.0`, which use fixed Zod 4. Its EVM SDK uses pinned
-`viem@2.48.11`; the core and Nani bundle retain `viem@2.33.2`.
+`viem@2.48.11`; the core and Nani bundle use `viem@2.35.0`.
 
 ## Usage
 

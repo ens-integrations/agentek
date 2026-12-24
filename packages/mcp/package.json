@@ -36,7 +36,7 @@
     "@agentek/tools": "workspace:^"
   },
   "peerDependencies": {
-    "viem": "2.33.2",
+    "viem": "2.35.0",
     "zod": "4.6.6"
   },
   "devDependencies": {
